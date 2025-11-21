@@ -1,0 +1,182 @@
+.navbar {
+  background: var(--color-primary);
+  padding: 0% 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-radius: 0 0 12px 12px;
+  margin: 0 80px;
+  width: auto;
+  position: relative;
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+}
+
+.nav-logo {
+  height: 80px;
+  width: auto;
+  transition: transform 0.3s ease;
+}
+
+.nav-logo:hover {
+  transform: scale(1.05);
+}
+
+.nav-menu {
+  display: flex;
+  gap: 35px;
+  align-items: center;
+}
+
+.nav-link {
+  color: var(--color-white);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 18px;
+  transition: all 0.3s;
+  padding: 12px 20px;
+  border-radius: 8px;
+}
+
+.nav-link:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-2px);
+}
+
+.btn-registrarse {
+  background: var(--color-white);
+  color: var(--color-primary);
+  border: none;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 16px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.btn-registrarse:hover {
+  background: #f8f9fa;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.25);
+}
+
+/* Responsive Navbar */
+@media (max-width: 1400px) {
+  .navbar {
+    margin: 0 100px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .navbar {
+    margin: 0 80px;
+  }
+  
+  .nav-container {
+    max-width: 1200px;
+  }
+  
+  .nav-logo {
+    height: 75px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .navbar {
+    margin: 0 70px;
+  }
+  
+  .nav-container {
+    padding: 0 25px;
+  }
+  
+  .nav-link {
+    font-size: 17px;
+    padding: 10px 18px;
+  }
+  
+  .nav-logo {
+    height: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    gap: 20px;
+    padding: 12px 20px;
+  }
+  
+  .nav-logo {
+    height: 65px;
+  }
+  
+  .nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  .nav-link {
+    font-size: 16px;
+    padding: 10px 16px;
+  }
+  
+  .btn-registrarse {
+    margin-top: 8px;
+    padding: 10px 22px;
+    font-size: 15px;
+  }
+  
+  .navbar {
+    margin: 0 50px;
+    padding: 8px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-menu {
+    gap: 12px;
+  }
+  
+  .nav-link {
+    font-size: 15px;
+    padding: 8px 14px;
+  }
+  
+  .nav-container {
+    padding: 0 20px;
+  }
+  
+  .navbar {
+    margin: 0 40px;
+  }
+  
+  .nav-logo {
+    height: 60px;
+  }
+  
+  .btn-registrarse {
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+}
+
+/* Para pantallas muy grandes (4K) */
+@media (min-width: 2000px) {
+  .nav-logo {
+    height: 100px;
+  }
+  
+  .nav-container {
+    max-width: 1600px;
+  }
+}
